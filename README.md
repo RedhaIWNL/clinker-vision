@@ -9,10 +9,6 @@ The system runs two camera lanes, each inside its own operating window:
 
 It tracks each godet across passes and raises an alert only when the evidence holds, instead of acting on one frame. The review viewer shows the evidence frame, the marked bucket, the measurements, and the alert timeline.
 
-![Clinker Vision alert viewer](docs/assets/clinker-vision.webp)
-
-*Built-in preview with synthetic evidence and demo labels. The confidence-style scores shown in the viewer are demonstration values; the production v2 contract reports `DAMAGE` events and row-count measurements. These are not production frames.*
-
 Built during an industrial internship at Holcim by Redha Meddour and Louai Nasrellah Soufi.
 
 ## Architecture
